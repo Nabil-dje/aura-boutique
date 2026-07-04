@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --aura-electric: #2563eb;
+  --aura-electric-light: #60a5fa;
+  --aura-cyan: #38bdf8;
+}
+
+.produits-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0d1220;
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 999;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.produits-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.produits-filter-label {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #9e9e9e;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.produits-search-input {
+  width: 100%;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1.5px solid #e4e2de;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.produits-search-input:focus {
+  border-color: var(--aura-electric);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.produits-cat-group {
+  display: flex;
+  gap: 6px;
+}
+
+.produits-cat-btn {
+  padding: 8px 15px;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: #ffffff;
+  color: #1a1a1a;
+  border: 1.5px solid #e4e2de;
+  transition: all 0.15s ease;
+}
+
+.produits-cat-btn.active {
+  font-weight: 600;
+  background: linear-gradient(120deg, var(--aura-electric), #1d4fd6);
+  color: #ffffff;
+  border-color: var(--aura-electric);
+  box-shadow: 0 8px 20px -8px rgba(37, 99, 235, 0.55);
+}
+
+.produits-stock-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  padding-bottom: 2px;
+}
+
+.produits-card {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.produits-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px -30px rgba(37, 99, 235, 0.4);
+}
+
+.produits-card-image {
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.produits-card-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(37, 99, 235, 0.12) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.6;
+}
+
+.produits-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 11px;
+  border-radius: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  z-index: 1;
+}
+
+.produits-badge.nouveau {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.produits-badge.promo {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.produits-out-of-stock {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 4px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.produits-card-body {
+  padding: 1.1rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.produits-card-desc {
+  font-size: 13px;
+  margin-bottom: 10px;
+  flex: 1;
+}
+
+.produits-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.produits-rating-count {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #9e9e9e;
+}
+
+.produits-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.produits-price {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 21px;
+  color: var(--aura-electric);
+}
+
+.produits-price-old {
+  font-size: 13px;
+  color: #9e9e9e;
+  text-decoration: line-through;
+}
+
+.produits-discount {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  background: #dcfce7;
+  color: #15803d;
+  padding: 1px 8px;
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+.produits-card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.produits-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 4rem;
+  color: #6b6b6b;
+}

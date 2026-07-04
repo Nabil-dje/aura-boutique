@@ -1,0 +1,20 @@
+/* ─────────────────────────────────────────────
+   STYLES GLOBAUX — Aura Audio
+───────────────────────────────────────────── */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  font-family: inherit;
+}

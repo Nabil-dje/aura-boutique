@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --aura-void: #05060c;
+  --aura-electric: #2563eb;
+  --aura-electric-light: #60a5fa;
+  --aura-cyan: #38bdf8;
+  --aura-fog: #94a3b8;
+  --aura-line: rgba(148, 163, 184, 0.16);
+}
+
+.apropos-hero {
+  position: relative;
+  background:
+    radial-gradient(55% 70% at 85% 0%, rgba(37, 99, 235, 0.32), transparent 60%),
+    linear-gradient(160deg, var(--aura-void) 0%, #0a0e1a 100%);
+  color: #ffffff;
+  padding: 6.5rem 1.5rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.apropos-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 10%, black 30%, transparent 75%);
+}
+
+.apropos-hero-logo {
+  position: relative;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 52px;
+  margin-bottom: 16px;
+  letter-spacing: -0.02em;
+}
+
+.apropos-hero-logo-accent {
+  background: linear-gradient(100deg, var(--aura-electric-light), var(--aura-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.apropos-hero-title {
+  position: relative;
+  color: #ffffff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.015em;
+  margin-bottom: 12px;
+}
+
+.apropos-hero-desc {
+  position: relative;
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  color: var(--aura-fog);
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.apropos-story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 3rem;
+  align-items: center;
+}
+
+.apropos-story-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.apropos-story-visual-box {
+  position: relative;
+  background: linear-gradient(160deg, #eff4ff 0%, #e4ecff 100%);
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 24px;
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: 0 30px 60px -30px rgba(37, 99, 235, 0.35);
+}
+
+.apropos-story-caption {
+  margin-top: 12px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  color: #2563eb;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}
+
+.apropos-mission {
+  max-width: 720px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.apropos-value-card {
+  text-align: center;
+  border-radius: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.apropos-value-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 50px -24px rgba(37, 99, 235, 0.3);
+}
+
+.apropos-value-icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+  display: inline-flex;
+  width: 56px;
+  height: 56px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(56, 189, 248, 0.08));
+}
+
+.apropos-advantage-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.apropos-advantage-icon {
+  font-size: 26px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(56, 189, 248, 0.08));
+}
+
+.apropos-stats-section {
+  position: relative;
+  background: linear-gradient(135deg, #1d4fd6 0%, #2563eb 55%, #1e3a8a 100%);
+  padding: 4.5rem 1.5rem;
+  overflow: hidden;
+}
+
+.apropos-stats-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+  background-size: 22px 22px;
+  opacity: 0.5;
+}
+
+.apropos-stat {
+  position: relative;
+  text-align: center;
+}
+
+.apropos-stat-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 4px;
+  letter-spacing: -0.02em;
+}
+
+.apropos-stat-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0;
+}
+
+.apropos-team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.apropos-team-member {
+  text-align: center;
+  width: 140px;
+}
+
+.apropos-team-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  margin: 0 auto 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.apropos-team-member:hover .apropos-team-avatar {
+  transform: scale(1.06);
+  box-shadow: 0 12px 30px -10px rgba(37, 99, 235, 0.5);
+}
+
+.apropos-team-name {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 2px;
+}
+
+.apropos-team-role {
+  font-size: 12px;
+  color: #6b6b6b;
+  margin: 0;
+}
+
+.apropos-section-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.apropos-eyebrow-center {
+  text-align: center;
+}
